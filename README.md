@@ -101,10 +101,6 @@ MAIN logged in with live values:
 | Diverter | `GVL.bDivert` | read by OIP |
 | Stack light | `GVL.nLampMask` (bit 0 green, bit 1 amber, bit 2 red) | read by OIP |
 
-## Credits
-
-The TwinCAT simulation setup follows Yohanes Sanjaya's articles on running TwinCAT 3 for simulation.
-
 ---
 
 **Fadi Abidi** · Automation & Robotics Engineer · Field guide #7

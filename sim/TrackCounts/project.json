@@ -1,0 +1,14 @@
+{
+  "version": 9,
+  "name": "track_counts_not_time",
+  "packages": [
+    "parts/oip.belt-conveyor",
+    "parts/oip.diffuse-sensor",
+    "parts/oip.box",
+    "parts/oip.diverter",
+    "parts/oip.despawner",
+    "parts/oip.stack-light"
+  ],
+  "scene": "scene.json",
+  "simHz": 500
+}

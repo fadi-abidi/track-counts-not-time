@@ -1,0 +1,3 @@
+sim/** linguist-vendored
+docs/** linguist-documentation
+*.st linguist-detectable=false

@@ -1,10 +1,16 @@
 # Track in counts, not in time
 
+[![PLC tests](https://github.com/fadi-abidi/track-counts-not-time/actions/workflows/plc-tests.yml/badge.svg)](https://github.com/fadi-abidi/track-counts-not-time/actions/workflows/plc-tests.yml)
+
 A reject diverter on a small conveyor line, driven by a real Beckhoff TwinCAT 3 PLC and simulated in Open Industry Project over a live ADS link. The PLC can decide when to push in two ways: by time or by encoder counts. Four runs at two belt speeds show why tracking should follow the belt, not the clock.
 
 ![Run 3: time mode at 0.5 m/s pushes the wrong box](media/run3_wrong_push.gif)
 
 Full video (1 min 48 s, narrated, sound on): [media/track_counts_not_time.mp4](media/track_counts_not_time.mp4)
+
+## No TwinCAT? Run it in your browser
+
+The same logic also runs in [FirstScan](https://github.com/Crossthread-ca/firstscan), with the line simulated in Structured Text and twelve TcUnit-style tests that run on every push. Two lines run side by side with the same boxes: one tracked in counts, one in time. See [firstscan/](firstscan/README.md).
 
 ## The line
 
@@ -78,6 +84,8 @@ MAIN logged in with live values:
 | `sim/` | Open Industry Project scene |
 | `docs/` | Build and commissioning guide (PDF): scene, tag map, tests, problems and fixes |
 | `media/` | Video, GIF and stills |
+| `firstscan/` | The same logic as a function block, a simulated line in ST and twelve unit tests, for the browser and the command line |
+| `.github/workflows/` | Runs FirstScan's check and tests on every push |
 
 ## Run it yourself
 

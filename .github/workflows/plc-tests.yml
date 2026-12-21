@@ -1,0 +1,37 @@
+name: PLC tests
+
+# Checks and tests the Structured Text in firstscan/ on every push, with FirstScan
+# (https://github.com/Crossthread-ca/firstscan). No Windows, no TwinCAT, no licence.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      # FirstScan version used for these results. Change it on purpose, not by accident.
+      FIRSTSCAN_COMMIT: 6ca736c500cb47115e479d64bf206b6cc2234216
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Get FirstScan
+        run: |
+          git init /tmp/firstscan
+          cd /tmp/firstscan
+          git remote add origin https://github.com/Crossthread-ca/firstscan.git
+          git fetch --depth 1 origin "$FIRSTSCAN_COMMIT"
+          git checkout --quiet FETCH_HEAD
+          npm ci --no-audit --no-fund
+
+      - name: Check (compile, like TwinCAT's error list)
+        run: node /tmp/firstscan/bin/firstscan.mjs check firstscan
+
+      - name: Unit tests (TcUnit style)
+        run: node /tmp/firstscan/bin/firstscan.mjs test firstscan

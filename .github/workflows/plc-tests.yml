@@ -15,9 +15,9 @@ jobs:
       # FirstScan version used for these results. Change it on purpose, not by accident.
       FIRSTSCAN_COMMIT: 6ca736c500cb47115e479d64bf206b6cc2234216
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
 

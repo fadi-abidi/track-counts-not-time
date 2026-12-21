@@ -7,6 +7,10 @@ Structured Text: no Windows, no TwinCAT, no licence.
 
 ## In the browser
 
+**[▶ Open the project in one click](https://fadi-abidi.github.io/Portfolio/track-counts/)**. It loads with the Scope already set up.
+
+Or load it yourself:
+
 1. Open the [FirstScan playground](https://crossthread-ca.github.io/firstscan/).
 2. Drop this `firstscan` folder on the page (or open the `.st` files).
 3. Press **Run**.

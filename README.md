@@ -10,6 +10,8 @@ Full video (1 min 48 s, narrated, sound on): [media/track_counts_not_time.mp4](m
 
 ## No TwinCAT? Run it in your browser
 
+**[▶ Open it in your browser](https://fadi-abidi.github.io/Portfolio/track-counts/)**: the project loads in FirstScan and starts running.
+
 The same logic also runs in [FirstScan](https://github.com/Crossthread-ca/firstscan), with the line simulated in Structured Text and twelve TcUnit-style tests that run on every push. Two lines run side by side with the same boxes: one tracked in counts, one in time. See [firstscan/](firstscan/README.md).
 
 ## The line
